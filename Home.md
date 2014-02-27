@@ -18,7 +18,7 @@ Currently **CloudSimEx** features:
 * MapReduce simulation.
 
 # Git Introduction and Installation 
-Follow instructions here: https://github.com/nikolayg/CloudSimEx/wiki/Installation
+Follow instructions here: https://github.com/Cloudslab/CloudSimEx/wiki/Installation
 
 # Set-up Procedure
 
