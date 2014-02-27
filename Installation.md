@@ -10,10 +10,10 @@ The CloudSimEx code is on Github. To use the project properly, you need the foll
 * Add git connector to Maven: Eclipse > Window > Preferences > Maven > Discovery > Open Catalog > Check: m2e-egit > Finish
 * Locate the `git` URL. You have two options (choose one):
     1. Fork to a new repository: (It will be under your GitHub account. You can make it private or public repository. You can send a pull request later to mirage it with the main Clouds-Lab repository)
-        * Go to: https://github.com/nikolayg/CloudSimEx and fork the repository.
+        * Go to: https://github.com/Cloudslab/CloudSimEx and fork the repository.
         * Go to your forked repository then locate the *Clone* button that will show you the git clone command, locate the URL, it should be something like: `https://github.com/GITHUB_USERNAME/REPO_NAME.git`
     2. Work on the main repository: 
-        * Clone the main repository: `https://github.com/nikolayg/CloudSimEx.git`
+        * Clone the main repository: `https://github.com/Cloudslab/CloudSimEx.git`
         * You will need to ask for write permissions of the repository
 * Now you can checkout the source code as follows:
     * In Eclipse choose Import -> Maven -> Check out Maven projects from SCM
@@ -44,7 +44,7 @@ GitHub developed the best GUI applications for Git. It doesn't just work for Git
     * Key: Just **past** (`⌘` + `v`) what you have in your clipboard (which is what's in `~/.ssh/id_rsa.pub`).
 * Locate the `git clone` command. You have two options (choose one):
     1. Fork to a new repository: (It will be under your GitHub account. You can make it private or public repository. You can send a pull request later to mirage it with the main Clouds-Lab repository)
-        * Go to: https://github.com/nikolayg/cloudsimex and fork the repository.
+        * Go to: https://github.com/Cloudslab/cloudsimex and fork the repository.
         * Go to your forked repository then locate the *Clone* button that will show you the SSH clone command, it should be something like: `git clone git@github.com:GITHUB_USERNAME/REPO_NAME.git`
     2. Work on the main repository: (It will be under Clouds-Lab account. It has to be a public repository)
         * You will use this command: `git clone git@github.com:cloudslab/cloudsimex.git`
@@ -84,7 +84,7 @@ Once you have changed something in your local repository folder, just go to GitH
     * Key: Just **past** (`⊞ Win` + `v`) what you have in your clipboard (which is what's in `~/.ssh/id_rsa.pub`).
 * Locate the `git clone` command. You have two options (choose one):
     1. Fork to a new repository: (It will be under your GitHub account. You can make it private or public repository. You can send a pull request later to mirage it with the main Clouds-Lab repository)
-        * Go to: https://github.org/nikolayg/cloudsimex and fork the repository.
+        * Go to: https://github.org/Cloudslab/cloudsimex and fork the repository.
         * Go to your forked repository then locate the *Clone* button that will show you the SSH clone command, it should be something like: `git clone git@github.com:GITHUB_USERNAME/REPO_NAME.git`
     2. Work on the main repository: (It will be under Clouds-Lab account. It has to be a public repository)
         * You will use this command: `git clone git@github.com:cloudslab/cloudsimex.git`
