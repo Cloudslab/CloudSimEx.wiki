@@ -22,16 +22,12 @@ Follow instructions here: https://github.com/Cloudslab/CloudSimEx/wiki/Installat
 
 # Set-up Procedure
 
-To set-up and use the **CloudSimEx** project you need to do the following:
+Installation and set-up instructions can be found here - http://nikolaygrozev.wordpress.com/2014/06/08/cloudsim-and-cloudsimex-part-1/
 
-* Install Java 7 for your platform
-* Set up Apache Maven 3 or later for your platform
-* Check out the source snapshot code for CloudSim from http://code.google.com/p/cloudsim/ and build it as per the instructions there
-* Clone the source code of CloudSimEx and build it with maven 
 
 # Documentation 
 
-Documentation is provided in the javadoc.
+Documentation is provided in the javadoc. Tutorials can be found here - http://nikolaygrozev.wordpress.com/category/cloudsimex/
 
 
 This project includes GeoLite2 data created by MaxMind, available from [[http://www.maxmind.com|http://www.maxmind.com]].
