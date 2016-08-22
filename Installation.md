@@ -67,7 +67,7 @@ Once you have changed something in your local repository folder, just go to GitH
 ## Windows ##
 > Confirmed to work on: Windows 7.
 
-* Install Git for Mac: http://git-scm.com/downloads
+* Install Git for Windows: http://git-scm.com/downloads
 * Open Git Bash (After running `ssh-keygen` leave everything empty, just press enter three times):
 
 ```
